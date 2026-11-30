@@ -60,6 +60,11 @@
       <td valign="top" width="57%">Narrative-based crypto trading platform enabling users to take bullish or bearish positions on market stories via Hyperliquid.</td>
       <td valign="middle" align="center" width="20%"><a href="https://github.com/CDSecurity/audits/blob/main/audit%20reports/Sway_Report.pdf" title="Sway | Report"><img src="https://img.shields.io/badge/VIEW-REPORT-297997?style=flat-square" alt="Sway | Report" /></a></td>
     </tr>
+        <tr>
+      <td valign="top" width="23%"><strong>Goo</strong><br /><sub>DEX aggregator</sub></td>
+      <td valign="top" width="57%">DEX aggregation protocol built on Robinhood Chain, with smart contracts handling token swap execution and liquidity routing.</td>
+      <td valign="middle" align="center" width="20%"><a href="https://github.com/CDSecurity/audits/blob/main/audit%20reports/GooExchange_Report.pdf" title="Goo | Report"><img src="https://img.shields.io/badge/VIEW-REPORT-297997?style=flat-square" alt="Goo | Report" /></a></td>
+    </tr>
   </tbody>
 </table>
 
