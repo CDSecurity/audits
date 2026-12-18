@@ -394,6 +394,11 @@
   </thead>
   <tbody>
     <tr>
+  <td valign="top" width="23%"><strong>Midnight ZK</strong><br /><sub>Zero-knowledge cryptography</sub></td>
+  <td valign="top" width="57%">Zero-knowledge proving infrastructure for the Midnight network, covering the foreign-field Edwards25519 circuit implementation, including elliptic-curve point validation, subgroup enforcement, point arithmetic, scalar multiplication, and canonical point encoding used in in-circuit signature verification.</td>
+  <td valign="middle" align="center" width="20%"><a href="https://github.com/CDSecurity/audits/blob/main/audit%20reports/Midnight-ZK-final-report.pdf" title="Midnight ZK | Report"><img src="https://img.shields.io/badge/VIEW-REPORT-297997?style=flat-square" alt="Midnight ZK | Report" /></a></td>
+</tr>
+    <tr>
       <td valign="top" width="23%"><strong>Whirl</strong><br /><sub>Privacy &amp; vesting</sub></td>
       <td valign="top" width="57%">Privacy-focused transaction protocol featuring its own ERC-20 token, WhirlToken, with token vesting functionality and an additional virtual privacy layer for private transactions, which was excluded from the audit scope.</td>
       <td valign="middle" align="center" width="20%"><a href="https://github.com/CDSecurity/audits/blob/main/audit%20reports/Whirl_Report.pdf" title="Whirl | Report"><img src="https://img.shields.io/badge/VIEW-REPORT-297997?style=flat-square" alt="Whirl | Report" /></a></td>
